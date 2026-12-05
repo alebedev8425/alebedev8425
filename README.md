@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi, I'm Alex 👋
-**Computer Science @ Mizzou · AI/ML + Software Engineering · Builder · Research Fellow**
+**Computer Science @ Mizzou · Software Engineering + AI/ML · Builder · Research Fellow**
 
 <p>
   <a href="https://www.linkedin.com/in/alexander-lebedev-aa7a4b28a/" target="_blank">
