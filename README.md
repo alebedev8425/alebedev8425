@@ -45,6 +45,19 @@
   <img alt="View Repo" src="https://img.shields.io/badge/View%20Repo-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<br/><br/>
+
+### 🌆 3D Resume
+**Interactive résumé with a scroll-driven walkthrough of a Miami-inspired downtown**  
+`React` · `TypeScript` · `React Three Fiber` · `Three.js` · `Cloudflare Pages`
+
+<a href="https://alexanderlebedev.pages.dev">
+  <img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-111827?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" />
+</a>
+<a href="https://github.com/alebedev8425/3DResume">
+  <img alt="View Repo" src="https://img.shields.io/badge/View%20Repo-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+</a>
+
 </div>
 
 ---
