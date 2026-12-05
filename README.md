@@ -10,6 +10,9 @@
   <a href="https://github.com/alebedev8425" target="_blank">
     <img height="34" alt="GitHub" src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+    <a href="https://alexanderlebedev.pages.dev" target="_blank">
+    <img height="34" alt="3D Resume" src="https://img.shields.io/badge/3D%20Resume-111827?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" />
+  </a>
 </p>
 
 <a href="#-featured-projects">Featured</a> •
